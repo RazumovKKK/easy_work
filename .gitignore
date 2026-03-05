@@ -1,0 +1,6 @@
+.env
+__pycache__
+vosk-model-ru-0.42
+vosk-model-small-ru-0.22
+__init.py__
+regions.json

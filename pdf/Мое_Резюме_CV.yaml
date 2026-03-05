@@ -1,0 +1,50 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.6/schema.json
+
+cv:
+  name: Разумов Константин Вадимович
+  location: 
+  email: razumov170804@gmail.com
+  phone: "+79877185100"
+  social_networks:
+    - network: GitHub
+      username: https://github.com/RazumovKKK
+    - network: Telegram
+      username: KostyanMonke
+  sections:
+    О себе:
+      - Я — перспективный Python-разработчик с опытом создания телеграм-ботов и работой с LLM. Стремлюсь к профессиональному росту и готов применять свои знания и навыки в разработке современных IT-решений. Участвовал в олимпиадах и хакатонах, где смог продемонстрировать свои аналитические и технические способности.
+    Навыки:
+      - 1) Языки программирования и технологии — Python, PostgreSQL
+      - 2) Инструменты разработки — Docker, Git, CI/CD
+      - 3) Принципы и подходы — асинхронное программирование, ООП, SOLID
+    Опыт:
+      - Разрабатывал телеграм-ботов с внедрением LLM, что позволило создавать интерактивные и интеллектуальные решения для пользователей.
+      - Создал телеграм-бота для сбора информации о новостях в области юриспруденции и генерации контента для телеграм-канала. Проект позволил автоматизировать процесс сбора и обработки информации, сделав её доступной для широкой аудитории.
+    Образование:
+      - institution: НИУ ВШЭ
+        area: бизнес-информатика
+        start_date: 2022-09
+        end_date: 2026-05
+        location: 
+        summary: ""
+    Достижения:
+      - Призёр олимпиады ICPC.
+      - Призёр хакатона.
+locale:
+  language: russian
+settings:
+  current_date: '2026-02-17'
+  render_command:
+    design: null
+    locale: null
+    typst_path: rendercv_output\NAME_IN_SNAKE_CASE_CV.typ
+    pdf_path: rendercv_output\NAME_IN_SNAKE_CASE_CV.pdf
+    markdown_path: rendercv_output\NAME_IN_SNAKE_CASE_CV.md
+    html_path: rendercv_output\NAME_IN_SNAKE_CASE_CV.html
+    png_path: rendercv_output\NAME_IN_SNAKE_CASE_CV.png
+    dont_generate_markdown: true
+    dont_generate_html: true
+    dont_generate_typst: false
+    dont_generate_pdf: false
+    dont_generate_png: true
+  bold_keywords: []
