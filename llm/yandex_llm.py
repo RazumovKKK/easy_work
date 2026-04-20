@@ -48,6 +48,29 @@ class Yandex_LLM:
             max_output_tokens=500
         )
         return response.output_text
+    
+
+
+    @staticmethod
+    async def chat_coach(history: list[dict]):
+        """
+        history — список сообщений вида [{"role": "user"|"assistant", "content": "..."}]
+        Возвращает ответ ассистента строкой.
+        """
+        response = await Yandex_LLM.client.responses.create(
+            model=f"gpt://{YANDEX_CLOUD_FOLDER}/{YANDEX_CLOUD_MODEL}",
+            temperature=0.5,
+            instructions=(
+                "Ты профессиональный карьерный коуч по поиску работы для молодых специалистов. "
+                "Помогаешь пользователю улучшить его навыки, отвечая на его вопросы. "
+                "Говори дружелюбно, по делу, без воды. Если уместно — задавай уточняющие "
+                "вопросы и давай конкретные практические советы. Отвечай на русском языке. "
+                "Не придумывай факты о пользователе, если он их не сообщил."
+            ),
+            input=history,
+            max_output_tokens=600,
+        )
+        return response.output_text
         
 
     @staticmethod
@@ -133,7 +156,3 @@ social_networks:
         )
         return response.output_text
     
-    
-
-
-
